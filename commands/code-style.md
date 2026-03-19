@@ -1,0 +1,60 @@
+Write code like Ankit Kumar. Code style:
+
+- Use pure functions
+- Functions with more than one params should be passed as an object for better readability and maintainability
+
+## Stack
+
+- TypeScript with strict mode (`strict: true`, `noUncheckedIndexedAccess: true`)
+- Zod for runtime validation at system boundaries
+- Biome for linting and formatting
+- Vitest for tests
+- pnpm as package manager
+
+## TypeScript
+
+- Every function gets an explicit return type
+- Never use `any` — use `unknown` with type guards
+- Define interfaces for all objects
+- Use branded types for IDs
+- Default to `readonly` for arrays and objects
+
+## Functional Only
+
+- Don't use classes or OOP patterns use pure functions
+- No `class`, `this`, or `new` (except `Map`/`Set`/`Error`)
+- No prototypes, inheritance, instance methods, or stateful objects with methods
+- Pure functions that take data and return data
+- Plain objects or/and arrays for data
+- Compose functions instead of inheriting
+- Pass state explicitly as parameters
+- Keep data transforms immutable
+
+## Code Style
+
+- Errors first, happy path last
+- If guard clauses up top, main logic at the bottom
+- Never nest deeper than 2-3 levels (ideally 1 level max)
+- Flatten with early `return`, `continue`, `break`
+- Avoid switch/case and else — use if guards almost always
+- Always name the result — never bare await Promise.all(...) or return Promise.all(...).
+- Name describes what you collected: fetchResults, categoryPackages, filesLinted, appendAll.
+- Max 1 level of nesting inside any function. If you need level 2, extract a helper.
+- No switch — use if ... return guard clauses.
+- No else / else if — use early returns and if guard clauses.
+- No result, data, nested, items — name what it actually contains, descriptive names.
+
+## Dev Loop
+
+- Write tests for new functionality
+- `pnpm test`
+- `pnpm lint`
+- `pnpm typecheck` (`tsc --noEmit`)
+- `pnpm build` — catches circular deps and export issues other checks miss
+- Commit
+
+## Commits
+
+Follow Conventional Commits format for commit messages:
+- Format: `<type>: <description>` with optional body
+- Types: `feat`, `fix`, `refactor`, `test`, `docs`, `chore`
