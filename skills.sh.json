@@ -1,0 +1,20 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Design",
+      "description": "My design taste, in three directions, plus general frontend rules.",
+      "skills": ["taste-story", "taste-precision", "taste-play", "design-taste-frontend"]
+    },
+    {
+      "title": "Workflow",
+      "description": "Getting code from branch to merged.",
+      "skills": ["pr"]
+    },
+    {
+      "title": "Writing",
+      "description": "Posts in my voice.",
+      "skills": ["x"]
+    }
+  ]
+}

@@ -6,13 +6,52 @@ A collection of AI skills, commands, and prompts for your coding agent. No slop.
 
 ---
 
+## Install
+
+```bash
+npx skills add arre-ankit/skills
+```
+
+Pick skills from the list, or name the ones you want:
+
+```bash
+npx skills add arre-ankit/skills --skill taste-story
+```
+
+Add `--global` to use a skill in every project, or `--list` to look without installing.
+
 ## Skills
+
+### Design
+
+My taste, in three directions. Pick one per project.
+
+| Skill | Feels like | Use it for |
+|-------|-------------|------------|
+| [taste-story](./skills/design/taste-story/SKILL.md) | Calm and elegant, one electric blue. 100 circles shrink to the one that matters | Landing pages, reports, anything with an argument |
+| [taste-precision](./skills/design/taste-precision/SKILL.md) | A dark instrument. Cubes rise like a skyline, and charts you can count | Developer tools, technical products, dashboards |
+| [taste-play](./skills/design/taste-play/SKILL.md) | A messy, funny desk. Sticky notes and buttons that squash | Consumer apps, onboarding |
+| [design-taste-frontend](./skills/design/design-taste-frontend/SKILL.md) | General frontend rules with dials for variance, motion and density | React and Tailwind work with no set direction |
+
+Then ask for it by name: "Build a landing page for my app using taste-story."
+
+### Workflow
 
 | Skill | Description |
 |-------|-------------|
-| [design-taste](./skills/design-taste/skill.md) | High-agency frontend skill — enforces opinionated, anti-slop UI patterns with configurable dials for variance, motion, and density |
-| [pr](./skills/pr/SKILL.md) | Automates the full GitHub PR lifecycle — branch, commit, push, open PR |
-| [x](./skills/x/skill.md) | Writes blunt, technical posts about AI and coding for X/Twitter |
+| [pr](./skills/workflow/pr/SKILL.md) | Automates the full GitHub PR lifecycle: branch, commit, push, open PR |
+
+### Writing
+
+| Skill | Description |
+|-------|-------------|
+| [x](./skills/writing/x/SKILL.md) | Writes blunt, technical posts about AI and coding for X/Twitter |
+
+### Add a skill
+
+1. Create `skills/<section>/<skill-name>/SKILL.md` with a `name` and `description` at the top. A new section is just a new folder.
+2. List it in `skills.sh.json` (sections on skills.sh) and `.claude-plugin/marketplace.json` (sections in the installer).
+3. Check it with `npx skills add . --list`.
 
 ## Commands
 
