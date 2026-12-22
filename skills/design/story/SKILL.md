@@ -1,10 +1,10 @@
 ---
 name: story
-description: Personal design taste "Story" - calm pale pages, huge condensed light serif headlines, black pill buttons, one electric blue, and charts that act out the argument as you scroll. Use whenever building or restyling a website, landing page, report, app screen, dashboard, component or chart and the user asks for the story skill or style, "my chart/storytelling/elegant taste", or a look like DevSignal, Kubera, Olyzon, Astor or Kohort. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
+description: Personal design taste "Story" - calm pale pages, huge condensed light serif headlines, black pill buttons, one electric blue, and charts that act out the argument as you scroll. Use whenever building or restyling a website, landing page, report, app screen, dashboard, component or chart and the user asks for the story skill or style, "my chart/storytelling/elegant taste", or a look like DevSignal, Kubera, Olyzon, Astor or Kohort. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy, plus 15 named moving visuals such as Shrinking dots, Dot rivers, Falling pile, Filling number, Score rings and Colour flood.
 license: Apache-2.0
 metadata:
   author: arre-ankit
-  version: "0.0.1"
+  version: "0.0.2"
 ---
 
 # Story
@@ -74,6 +74,8 @@ A white rounded panel with a soft blue-tinted shadow, the only shadow on the pag
 
 ## Visuals and charts
 
+- **The visual library:** 15 ready-made moving visuals, each picked by the author and each fed by your data. Read `references/visuals.md` before drawing anything yourself: it lists them by job, with names, codes, prompts and data formats. If the author names one ("Dot rivers"), use that one.
+- When the author describes a feeling ("calm", "engineered", "a bit silly"), look the word up in `references/words.md`.
 - **The scroll story:** a tall section with a stage that stays in view. Each step moves the same marks to a new arrangement: grid, filtered, grouped, lined up, one. Text beside it changes with the step. Also give clickable steps, so nobody is forced to scroll.
 - **Shrinking dots, the signature:** size stands for importance. As the count falls, each circle that remains gets bigger, and the last one grows until it fills the stage and becomes the background of the conclusion. Use `assets/shrinking-dots.js`; change the numbers and the words, not the behavior.
   - Every circle is one real item and stays the same circle throughout.
@@ -105,7 +107,7 @@ Use the sans for all headings and keep the serif for one figure per screen. No s
 
 ## Avoid
 
-Gradient blobs, blue-highlighted words, charts with every series colored, stat rows with no story, serif body text, shadows on cards, fake customer quotes.
+Cards that flip, pictures that break into particles, tiles that squeeze open, gradient blobs, blue-highlighted words, charts with every series colored, stat rows with no story, serif body text, shadows on cards, fake customer quotes.
 
 ## Before you finish
 

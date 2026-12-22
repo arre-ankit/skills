@@ -1,22 +1,22 @@
 ---
 name: play
-description: Personal design taste "Play" - warm paper, deep teal, coral and marigold, sticky notes you can drag, squashy tactile buttons, characters that watch the cursor and a sense of humor. Use whenever building or restyling a website, landing page, consumer app, app screen, onboarding, component or chart and the user asks for the play skill or style, "my fun/warm/playful taste", or a look like Faff, NextDoor.Company, Konbini, UploadThing, Pogo or Snitch. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
+description: Personal design taste "Play" - warm paper, deep teal, coral and marigold, squashy tactile buttons, charts made of toys, characters that watch the cursor and a sense of humor. Use whenever building or restyling a website, landing page, consumer app, app screen, onboarding, component or chart and the user asks for the play skill or style, "my fun/warm/playful taste", or a look like Faff, NextDoor.Company, Konbini, UploadThing, Pogo or Snitch. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy, plus 12 named moving visuals such as Nosy crowd, Jelly bars, Ball jar, Toy blocks, Data garden and Doodle town.
 license: Apache-2.0
 metadata:
   author: arre-ankit
-  version: "0.0.1"
+  version: "0.0.2"
 ---
 
 # Play
 
-A desk, not a dashboard. Things have weight, sit at slight angles and react when you touch them. Under the mess the structure is strict, which is why it still works as a product.
+A toy box, not a dashboard. Things have weight, have faces and react when you touch them. Under the fun the structure is strict, which is why it still works as a product.
 
-Drawn from: Faff (sticky notes, one looping line, picture pills in headlines), NextDoor.Company (eyes that follow you and complain), Konbini (stickers on a real dashboard), UploadThing and JENV (attitude), Pogo and memrynote (pressable buttons), Opensource UI (illustrated footer).
+Drawn from: Faff (picture pills in headlines, a chat phone, kind words in bubbles), NextDoor.Company (eyes that follow you and complain), Konbini (stickers on a real dashboard), UploadThing and JENV (attitude), Pogo and memrynote (pressable buttons), Opensource UI (illustrated footer).
 
 ## Start here
 
 1. Find the physical thing in the product: notes, receipts, parcels, tickets. That object is the main visual, and one of it equals one real unit.
-2. Give the product one small character or habit. Here it is a pair of eyes. One is charming; three is a circus.
+2. Give the product one kind of character. Here it is anything with a pair of eyes. A crowd of the same creature is one idea; two different mascots are a circus.
 3. Copy `assets/ui.css` in first. It holds every token and basic component.
 4. Load fonts: Unbounded 500/600 for headings, Onest for everything you read, Architects Daughter for notes only.
 
@@ -37,7 +37,6 @@ Drawn from: Faff (sticky notes, one looping line, picture pills in headlines), N
 
 - Straight grid, crooked objects. Tilt notes 2 to 7 degrees; never tilt text blocks, tables, forms or main buttons.
 - Let objects cross section edges to tie the colors together.
-- One thick coral line may loop through a section to connect steps. One per page.
 - On a phone, move loose objects out of the text and tuck two or three along the bottom edge of the section. They must never cover a headline.
 - Radius: 24px cards, 16px buttons, 14px fields. Notes stay nearly square.
 
@@ -75,7 +74,9 @@ A speech bubble: thick teal outline, one tight corner, hard shadow that turns co
 
 ## Visuals and charts
 
-- **Main visual:** a pile of the real object. It can be dragged, and a button sorts it into order. Going from mess to order is the pitch.
+- **The visual library:** 12 ready-made moving visuals, each picked by the author and each fed by your data. Read `references/visuals.md` before drawing anything yourself: it lists them by job, with names, codes, prompts and data formats. If the author names one ("Nosy crowd"), use that one.
+- When the author describes a feeling ("calm", "engineered", "a bit silly"), look the word up in `references/words.md`.
+- **Main visual:** toys and characters that carry the data. Balls drop into a jar, bricks stack, flowers grow, bars have faces. One object is one real unit.
 - **Charts:** chunky bars with rounded tops, or stacks of the object itself. The important bar is coral, the rest sand. Point at it with a handwritten note and a small arrow. Print the values. The scale still starts at zero; playful is not the same as wrong.
 - Several series, in this order: `#0089a3`, `#ee5030`, `#7a4fd0`, `#b87a00` (checked for color blindness on cream). Never two y-axes.
 - Draw icons as simple flat shapes with thick strokes. Do not use emoji as interface icons.
@@ -96,11 +97,11 @@ Talk like a helpful friend with good timing. Jokes go in asides, empty states an
 
 ## Inside an app
 
-Keep one flat background, straight objects, chunky controls and strip rows. Drop the looping line, scattered notes and tilted things. The character appears in empty states and successes only. The second time someone does a task, the joke should be out of the way.
+Keep one flat background, straight objects, chunky controls and strip rows. Drop the scenes and tilted things. The character appears in empty states and successes only. The second time someone does a task, the joke should be out of the way.
 
 ## Avoid
 
-Tilted text blocks, more than one character, confetti on ordinary actions, emoji icons, pastel gradients, handwriting for instructions, jokes in error messages about money or data.
+Scattered sticky notes, a rope or line looping through cards, sticker walls, balloons, dominoes and fish (all turned down), tilted text blocks, more than one kind of character, confetti on ordinary actions, emoji icons, pastel gradients, handwriting for instructions, jokes in error messages about money or data.
 
 ## Before you finish
 

@@ -1,10 +1,10 @@
 ---
 name: precision
-description: Personal design taste "Precision" - near-black, hairline-drawn, engineered interfaces with isometric 3D line visuals, mono labels, square buttons and one electric accent. Use whenever building or restyling a website, landing page, app screen, dashboard, component or chart and the user asks for the precision skill or style, "my precise/dark/technical taste", or a look like Poolside, Command, Iridius or Steel. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
+description: Personal design taste "Precision" - near-black, hairline-drawn, engineered interfaces with isometric 3D line visuals, mono labels, square buttons and one electric accent. Use whenever building or restyling a website, landing page, app screen, dashboard, component or chart and the user asks for the precision skill or style, "my precise/dark/technical taste", or a look like Poolside, Command, Iridius or Steel. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy, plus 17 named moving visuals such as Cube skyline, Dash graph, Exploded layers, Radar sweep, Packet wires and Split-flap board.
 license: Apache-2.0
 metadata:
   author: arre-ankit
-  version: "0.0.1"
+  version: "0.0.2"
 ---
 
 # Precision
@@ -75,6 +75,8 @@ A bordered cell: text area on top, a hairline, then a bar with a status on the l
 
 ## Visuals and charts
 
+- **The visual library:** 17 ready-made moving visuals, each picked by the author and each fed by your data. Read `references/visuals.md` before drawing anything yourself: it lists them by job, with names, codes, prompts and data formats. If the author names one ("Cube skyline"), use that one.
+- When the author describes a feeling ("calm", "engineered", "a bit silly"), look the word up in `references/words.md`.
 - **Main visual:** isometric solids in outline. Fill faces with the ground color so lines hide correctly, and light only the live faces with the accent. Tie each solid to one real unit (one cube = one message).
 - **Cube skyline, the signature:** a field of outlined cubes that rise and fall in a slow wave, lift like buildings near the cursor, and settle back. One cube is one real item; the lit one is the answer. Clicking may change the page accent. Use `assets/cube-field.js`.
 - **Exploded diagram:** stack the stages as plates, connect them with dashed vertical lines, label each with a mono callout on a leader line. Pointing at one plate dims the rest.
@@ -102,7 +104,7 @@ Drop the 3D, the Doto numbers and cursor effects. Keep the rail, hairlines, mono
 
 ## Avoid
 
-Glowing borders, glass, purple gradients, rounded cards, drop shadows, decorative noise, more than one accent, body text in mono, a 3D shape that stands for nothing.
+Calendar heat grids, glowing borders, glass, purple gradients, rounded cards, drop shadows, decorative noise, more than one accent, body text in mono, a 3D shape that stands for nothing.
 
 ## Before you finish
 
