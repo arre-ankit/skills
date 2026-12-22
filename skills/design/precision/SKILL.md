@@ -1,6 +1,6 @@
 ---
-name: taste-precision
-description: Personal design taste "Precision" - near-black, hairline-drawn, engineered interfaces with isometric 3D line visuals, mono labels, square buttons and one electric accent. Use whenever building or restyling a website, landing page, app screen, dashboard, component or chart and the user asks for taste-precision, "my precise/dark/technical taste", or a look like Poolside, Command, Iridius or Steel. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
+name: precision
+description: Personal design taste "Precision" - near-black, hairline-drawn, engineered interfaces with isometric 3D line visuals, mono labels, square buttons and one electric accent. Use whenever building or restyling a website, landing page, app screen, dashboard, component or chart and the user asks for the precision skill or style, "my precise/dark/technical taste", or a look like Poolside, Command, Iridius or Steel. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
 license: Apache-2.0
 metadata:
   author: arre-ankit

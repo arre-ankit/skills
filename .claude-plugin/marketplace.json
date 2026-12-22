@@ -8,7 +8,7 @@
       "description": "Three design tastes (Story, Precision, Play) and general frontend rules.",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/design/taste-story", "./skills/design/taste-precision", "./skills/design/taste-play", "./skills/design/design-taste-frontend"]
+      "skills": ["./skills/design/story", "./skills/design/precision", "./skills/design/play", "./skills/design/design-taste-frontend"]
     },
     {
       "name": "workflow",

@@ -1,6 +1,6 @@
 ---
-name: taste-play
-description: Personal design taste "Play" - warm paper, deep teal, coral and marigold, sticky notes you can drag, squashy tactile buttons, characters that watch the cursor and a sense of humor. Use whenever building or restyling a website, landing page, consumer app, app screen, onboarding, component or chart and the user asks for taste-play, "my fun/warm/playful taste", or a look like Faff, NextDoor.Company, Konbini, UploadThing, Pogo or Snitch. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
+name: play
+description: Personal design taste "Play" - warm paper, deep teal, coral and marigold, sticky notes you can drag, squashy tactile buttons, characters that watch the cursor and a sense of humor. Use whenever building or restyling a website, landing page, consumer app, app screen, onboarding, component or chart and the user asks for the play skill or style, "my fun/warm/playful taste", or a look like Faff, NextDoor.Company, Konbini, UploadThing, Pogo or Snitch. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
 license: Apache-2.0
 metadata:
   author: arre-ankit

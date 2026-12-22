@@ -1,4 +1,4 @@
-/* taste-play: tokens and basic components. Paste first, then add page layout. */
+/* play: tokens and basic components. Paste first, then add page layout. */
 :root{color-scheme:light;--bg:#efe9da;--panel:#fffdf6;--ink:#06323a;--ink-2:#46646a;--teal:#034a55;--line:#06323a;
 --accent:#ee5030;--accent-deep:#a92f16;--sun:#f0ae2c;--sage:#a5c6b6;--tan:#cf9c70;--sky:#b7dcea;--bad:#a5230c;--ok:#1c6b45;
 --c1:#0089a3;--c2:#ee5030;--c3:#7a4fd0;--c4:#b87a00;

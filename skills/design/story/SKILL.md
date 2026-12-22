@@ -1,6 +1,6 @@
 ---
-name: taste-story
-description: Personal design taste "Story" - calm pale pages, huge condensed light serif headlines, black pill buttons, one electric blue, and charts that act out the argument as you scroll. Use whenever building or restyling a website, landing page, report, app screen, dashboard, component or chart and the user asks for taste-story, "my chart/storytelling/elegant taste", or a look like DevSignal, Kubera, Olyzon, Astor or Kohort. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
+name: story
+description: Personal design taste "Story" - calm pale pages, huge condensed light serif headlines, black pill buttons, one electric blue, and charts that act out the argument as you scroll. Use whenever building or restyling a website, landing page, report, app screen, dashboard, component or chart and the user asks for the story skill or style, "my chart/storytelling/elegant taste", or a look like DevSignal, Kubera, Olyzon, Astor or Kohort. Covers buttons, prompt boxes, forms, tables, charts, motion, footers and copy.
 license: Apache-2.0
 metadata:
   author: arre-ankit

@@ -15,7 +15,7 @@ npx skills add arre-ankit/skills
 Pick skills from the list, or name the ones you want:
 
 ```bash
-npx skills add arre-ankit/skills --skill taste-story
+npx skills add arre-ankit/skills --skill story
 ```
 
 Add `--global` to use a skill in every project, or `--list` to look without installing.
@@ -28,12 +28,12 @@ My taste, in three directions. Pick one per project.
 
 | Skill | Feels like | Use it for |
 |-------|-------------|------------|
-| [taste-story](./skills/design/taste-story/SKILL.md) | Calm and elegant, one electric blue. 100 circles shrink to the one that matters | Landing pages, reports, anything with an argument |
-| [taste-precision](./skills/design/taste-precision/SKILL.md) | A dark instrument. Cubes rise like a skyline, and charts you can count | Developer tools, technical products, dashboards |
-| [taste-play](./skills/design/taste-play/SKILL.md) | A messy, funny desk. Sticky notes and buttons that squash | Consumer apps, onboarding |
+| [story](./skills/design/story/SKILL.md) | Calm and elegant, one electric blue. 100 circles shrink to the one that matters | Landing pages, reports, anything with an argument |
+| [precision](./skills/design/precision/SKILL.md) | A dark instrument. Cubes rise like a skyline, and charts you can count | Developer tools, technical products, dashboards |
+| [play](./skills/design/play/SKILL.md) | A messy, funny desk. Sticky notes and buttons that squash | Consumer apps, onboarding |
 | [design-taste-frontend](./skills/design/design-taste-frontend/SKILL.md) | General frontend rules with dials for variance, motion and density | React and Tailwind work with no set direction |
 
-Then ask for it by name: "Build a landing page for my app using taste-story."
+Then ask for it by name: "Build a landing page for my app using the story skill."
 
 ### Workflow
 
