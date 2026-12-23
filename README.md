@@ -33,7 +33,6 @@ My taste, in three directions. Pick one per project.
 | [story](./skills/design/story/SKILL.md) | Calm and elegant, one electric blue. 15 moving visuals, from 100 dots that become 1 to numbers that fill like a glass | Landing pages, reports, anything with an argument |
 | [precision](./skills/design/precision/SKILL.md) | A dark instrument. 17 moving visuals, from a breathing cube skyline to charts you can count | Developer tools, technical products, dashboards |
 | [play](./skills/design/play/SKILL.md) | A toy box. 12 moving visuals, from bars with faces to a nosy crowd | Consumer apps, onboarding |
-| [design-taste-frontend](./skills/design/design-taste-frontend/SKILL.md) | General frontend rules with dials for variance, motion and density | React and Tailwind work with no set direction |
 
 Then ask for it by name:
 

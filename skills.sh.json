@@ -3,8 +3,8 @@
   "groupings": [
     {
       "title": "Design",
-      "description": "My design taste, in three directions, plus general frontend rules.",
-      "skills": ["story", "precision", "play", "design-taste-frontend"]
+      "description": "My design taste, in three directions.",
+      "skills": ["story", "precision", "play"]
     },
     {
       "title": "Writing",
