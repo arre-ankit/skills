@@ -226,7 +226,7 @@ One line is one day. The land rises where the value is high. Draw the data as la
 { rows: null, top: 840, unit: 'ms' }
 ```
 
-### Packet wires (P17)
+### Packet wires (P16)
 
 One square on the wire is one request. Draw the system as small outlined boxes joined by straight wires with square corners. Small filled squares travel along the wires, wait when a box is busy and leave a count behind. Colour only the traffic, never the boxes.
 
@@ -238,7 +238,7 @@ One square on the wire is one request. Draw the system as small outlined boxes j
 { nodes: [['You', .1, .5], ['Gate', .34, .5], ['Think', .6, .2], ['Store', .6, .5], ['Tools', .6, .8], ['Reply', .88, .5]], wires: [[0, 1], [1, 2], [1, 3], [1, 4], [2, 5], [3, 5], [4, 5]] }
 ```
 
-### Dotted globe (P18)
+### Dotted globe (P17)
 
 One arc is one live connection between two cities. Turn a globe made only of small dots. Thin arcs jump from city to city and leave a short trail. Dragging or moving the cursor turns the globe. Show how many places are connected, set in dot-matrix numerals.
 

@@ -46,7 +46,7 @@ v.stop(); // when the page or component goes away
 
 ## The visuals
 
-### Pill words (L03)
+### Pill words (L01)
 
 One pill is one word you can picture. Write one short, friendly sentence in very wide type and replace or follow its key words with fat coloured pills that hold a small picture. The picture inside each pill rolls to the next one now and then. Pills wiggle on hover.
 
@@ -58,7 +58,7 @@ One pill is one word you can picture. Write one short, friendly sentence in very
 { rows: [['find your', { color: orange, icons: ['case', 'star', 'face'] }], [{ color: lake, icons: ['house', 'pin', 'star'] }, 'home,'], ['meet your', { color: sun, icons: ['face', 'chat', 'pin'] }], ['neighbours', { color: plum, icons: ['chat', 'face', 'case'] }]] }
 ```
 
-### Nosy crowd (L04)
+### Nosy crowd (L02)
 
 One creature is one teammate or one user who is online. Line up a crowd of simple round creatures at the bottom of the page. Their big eyes follow the cursor everywhere, they blink at different times, and the one you point at hops. Use them for empty screens and waitlists.
 
@@ -70,7 +70,7 @@ One creature is one teammate or one user who is online. Line up a crowd of simpl
 { line: 'psst… who are you?', count: 7 }
 ```
 
-### Chatty phone (L05)
+### Chatty phone (L03)
 
 One bubble is one real message. Show the product as a chat inside a simple phone. Bubbles pop in one at a time with a small bounce, with three hopping dots before each reply. A thick line loops behind the phone. End on the thing that got done.
 
@@ -82,7 +82,7 @@ One bubble is one real message. Show the product as a chat inside a simple phone
 { name: 'Pip', chat: [['me', 'Cake for Friday?'], ['them', 'On it. Chocolate?'], ['me', 'Yes please!'], ['them', 'Ordered. 6 pm.'], ['me', 'You are a star']] }
 ```
 
-### Ball jar (L06) - chart
+### Ball jar (L04) - chart
 
 One ball is one order today. Fill a big glass jar with coloured balls, one for each sale, that drop in, bounce and settle. The jar is the chart: a full jar is a good day. A click shakes it. Write the count on a paper label.
 
@@ -94,7 +94,7 @@ One ball is one order today. Fill a big glass jar with coloured balls, one for e
 { count: 74, label: 'orders today' }
 ```
 
-### Jelly bars (L07) - chart
+### Jelly bars (L05) - chart
 
 One bar is one day. Its height is the number on its belly. Make the bar chart from soft fat bars with small faces. They spring up past their height and wobble back. Poking one squashes it and its neighbours shake. The tallest bar smiles the most.
 
@@ -106,7 +106,7 @@ One bar is one day. Its height is the number on its belly. Make the bar chart fr
 { bars: [['Mon', 24], ['Tue', 41], ['Wed', 33], ['Thu', 58], ['Fri', 72], ['Sat', 49]] }
 ```
 
-### Doodle town (L09)
+### Doodle town (L06)
 
 One building is one shop, customer or place you serve. Close the page with a town drawn in one wobbly pen line that draws itself from left to right. Then small things move: the big wheel turns, a car drives past, clouds drift and windows light up. Hovering a building colours it in.
 
@@ -118,7 +118,7 @@ One building is one shop, customer or place you serve. Close the page with a tow
 { count: 9 }
 ```
 
-### Kind words (L10)
+### Kind words (L07)
 
 One bubble is one real quote from one real person. Float chat bubbles with real customer words loosely around one short line in the middle. They pop in one by one, bob slowly, and drift away from the cursor. Vary the sizes and leave space between them.
 
@@ -130,7 +130,7 @@ One bubble is one real quote from one real person. Float chat bubbles with real 
 { lines: ['we like', 'you too'], quotes: [['Best part of', 'my Monday.'], ['Saved me two', 'hours. Again.'], ['My dad uses', 'it too!'], ['So quick!'], ['It just knew.'], ['10 out of 10']] }
 ```
 
-### Toy blocks (L11) - chart
+### Toy blocks (L08) - chart
 
 One brick is ten sign-ups. Build the bar chart brick by brick. Studded toy bricks fall into their columns, land with a small squash and stack up to the value. A little figure stands on the tallest stack. When new data comes, the stacks tumble and build again.
 
@@ -142,7 +142,7 @@ One brick is ten sign-ups. Build the bar chart brick by brick. Studded toy brick
 { stacks: [['Jan', 30], ['Feb', 50], ['Mar', 40], ['Apr', 70], ['May', 60]], worth: 10, unit: 'sign-ups' }
 ```
 
-### Paper planes (L13)
+### Paper planes (L09)
 
 One plane is one message on its way. Send small folded paper planes across the page, each leaving a dashed trail with a loop in it. They land in a mailbox, its flag goes up and the count grows by one. Use it for sending, sharing and inviting.
 
@@ -154,7 +154,7 @@ One plane is one message on its way. Send small folded paper planes across the p
 { title: 'on its way', count: 17 }
 ```
 
-### Data garden (L14) - chart
+### Data garden (L10) - chart
 
 One flower is one habit. A taller stem means a longer streak. Grow the chart as a row of flowers. Stems rise from the soil to the value, leaves unfold on the way and the flower opens last. They lean gently in the wind, and a bee follows the cursor from bloom to bloom.
 
@@ -166,7 +166,7 @@ One flower is one habit. A taller stem means a longer streak. Grow the chart as 
 { flowers: [['walk', 18], ['read', 31], ['sleep', 24], ['cook', 12], ['write', 27], ['stretch', 21]] }
 ```
 
-### Snail race (L15)
+### Snail race (L11)
 
 One snail is one team. Its place on the track is its real score. Show a ranking as a race. Each lane has one snail with its own colour that crawls to its score and leaves a shiny trail. The leader wears a small crown. When scores change they overtake each other.
 
@@ -178,7 +178,7 @@ One snail is one team. Its place on the track is its real score. Show a ranking 
 { names: ['Ana', 'Bo', 'Cy', 'Dee'], rounds: [[62, 40, 81, 55], [70, 88, 64, 45], [92, 61, 50, 78]] }
 ```
 
-### Pizza chart (L18) - chart
+### Pizza chart (L12) - chart
 
 One slice is one kind of spending. A wide slice costs more. Draw shares of a whole as one big pizza. Each slice has its own topping and slides out when you point at it, with stretchy cheese strings and its share beside it. Use it for two to five parts, never more.
 

@@ -70,7 +70,7 @@ One tile is one app, skill or customer. The pile is as big as the real number. L
 { lines: ['Works with', 'all {n} of your apps'], count: 41, images: [] }
 ```
 
-### Long line (S04)
+### Long line (S03)
 
 The line is the journey. One stop is one milestone. Draw one thick blue ribbon that starts at the edge, makes a big loop and leaves on the other side as the reader scrolls. A stop with a short label appears each time the line passes a milestone. It should tie the sections together.
 
@@ -82,7 +82,7 @@ The line is the journey. One stop is one milestone. Draw one thick blue ribbon t
 { stops: [['Day 1', 'Say hello'], ['Week 2', 'First launch'], ['Month 6', 'A full team']] }
 ```
 
-### Company ring (S05)
+### Company ring (S04)
 
 One disc is one company, client or partner. Set a short bold headline in the middle of a solid blue screen and let round company badges travel around it in a wide oval. Badges at the front are bigger, badges at the back are smaller. The badge under the cursor grows.
 
@@ -94,7 +94,7 @@ One disc is one company, client or partner. Set a short bold headline in the mid
 { lines: ['We back {n} small', 'companies.'], names: Array(18).fill('') }
 ```
 
-### Temperature drift (S07)
+### Temperature drift (S05)
 
 One cluster is one molecule, user or task. Its speed is the value. Fill the screen with soft clusters that drift. Moving down a thin scale on the left changes the whole scene: at the hot end the ground is red and everything rushes, at the cold end it is blue and almost still. Show the live reading beside the scale.
 
@@ -106,7 +106,7 @@ One cluster is one molecule, user or task. Its speed is the value. Fill the scre
 { from: 37, to: -13, unit: '°', lines: ['Warm. Everything rushes.', 'Cooler. It starts to slow.', 'Cold. Almost still.'], count: 26 }
 ```
 
-### Step wheel (S08)
+### Step wheel (S06)
 
 One spoke is one step in the process. Draw a thin-line wheel with one spoke per step. The wheel turns so the current step always points at its name on the right, while the other names wait faded below. Use it for "how it works".
 
@@ -118,7 +118,7 @@ One spoke is one step in the process. Draw a thin-line wheel with one spoke per 
 { steps: [['Listen', 'Read every message.'], ['Score', 'Rank what matters.'], ['Plan', 'Pick the next move.'], ['Send', 'Reach the right person.'], ['Learn', 'Feed the result back.']] }
 ```
 
-### Score rings (S09) - chart
+### Score rings (S07) - chart
 
 One ring is one measure. A full circle is 100. Show the score as rings inside each other, one per measure, drawn as thick arcs over a pale blue disc. They sweep round one after another while the total counts up in a black circle in the middle. Name each ring at its side.
 
@@ -130,7 +130,7 @@ One ring is one measure. A full circle is 100. Show the score as rings inside ea
 { rings: [['Reach', 82], ['Fit', 64], ['Timing', 91], ['Trust', 48]], total: null }
 ```
 
-### Filling number (S10) - chart
+### Filling number (S08) - chart
 
 The level inside the number is the number itself. Make the main figure as large as the section allows, in light serif, and fill it like a glass: blue liquid rises inside the digits to the real percentage with a slow wave on top. The empty part stays pale.
 
@@ -142,7 +142,7 @@ The level inside the number is the number itself. Make the main figure as large 
 { value: 73, unit: '%', label: 'of new users come back the next day' }
 ```
 
-### Dot rivers (S12) - chart
+### Dot rivers (S09) - chart
 
 One dot is one visitor. The width of a river is how many went that way. Show where people go as rivers. Every dot leaves from the same place on the left, follows its river and ends in one of three named outcomes with its count. The dots keep flowing so the split is easy to feel.
 
@@ -154,7 +154,7 @@ One dot is one visitor. The width of a river is how many went that way. Show whe
 { rivers: [['bought', 18], ['will come back', 33], ['left', 45]], worth: 1 }
 ```
 
-### Overlapping hills (S13) - chart
+### Overlapping hills (S10) - chart
 
 One hill is one month. A tall peak means a busy hour. Stack one filled hill per month, each overlapping the one behind it, from pale sky at the back to deep blue in front. The hills rise from flat when they enter. A thin line follows the cursor and names the hour.
 
@@ -166,7 +166,7 @@ One hill is one month. A tall peak means a busy hour. Stack one filled hill per 
 { rows: null, at: k => `${round(k * 24)}:00` }
 ```
 
-### Regrouping crowd (S14) - chart
+### Regrouping crowd (S11) - chart
 
 One dot is one person. The same dots answer every question. Use one crowd of coloured dots for several questions. With each click the same dots swim into new groups: everyone, then by team, then by city. Keep colours fixed so the reader can follow people across.
 
@@ -178,7 +178,7 @@ One dot is one person. The same dots answer every question. Use one crowd of col
 { views: [['Everyone', ['108 people']], ['By team', ['Build', 'Sell', 'Help']], ['By city', ['Delhi', 'Lagos', 'Lima', 'Oslo']]], people: null, colorBy: 1 }
 ```
 
-### Falling petals (S15)
+### Falling petals (S12)
 
 One petal is one invoice. When it is paid, it lets go. Draw one large red flower beside the headline. Each finished task lets go of one petal, which drifts down and rests on the ground. When the flower is bare it blooms again. Keep a small count of what is left.
 
@@ -190,7 +190,7 @@ One petal is one invoice. When it is paid, it lets go. Draw one large red flower
 { count: 26, label: 'invoices left to pay' }
 ```
 
-### Standing crowd (S16) - chart
+### Standing crowd (S13) - chart
 
 One figure is one person in ten. Say the share with people, not a percentage. Show a crowd of simple figures. The ones who match step forward, grow and turn blue, and the sentence beside them changes to "4 in 10".
 
@@ -202,7 +202,7 @@ One figure is one person in ten. Say the share with people, not a percentage. Sh
 { facts: [[3, 'read it on a phone'], [7, 'share it with a friend'], [4, 'come back tomorrow']] }
 ```
 
-### Colour flood (S17)
+### Colour flood (S14)
 
 One screen is one fact. The dot carries you to the next. Give each fact a full screen of flat colour with one enormous light number. A small dot waits in the corner, then swells until its colour covers everything and the next number stands in it. Clicking starts the flood from the cursor.
 
@@ -214,7 +214,7 @@ One screen is one fact. The dot carries you to the next. Give each fact a full s
 { facts: [['1', 'idea to start with'], ['24h', 'to see it on screen'], ['1,200', 'people on the first day'], ['80%', 'still here a month later']] }
 ```
 
-### Day clock (S18) - chart
+### Day clock (S15) - chart
 
 One ray is one hour. A long ray means a busy hour. Put a whole day on a circle: 24 rays around a dark centre, each as long as that hour was busy. A hand sweeps round and lights the hours it passes, and the time counts in the middle.
 
