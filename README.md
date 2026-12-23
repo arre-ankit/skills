@@ -48,19 +48,12 @@ You can also ask for a visual by name: "Use the precision skill, with Cube skyli
 | Skill | Description |
 |-------|-------------|
 | [trailer](./skills/writing/trailer/SKILL.md) | Writes launch video scripts that open on a feeling, not the product, with the picture for each line |
-| [x](./skills/writing/x/SKILL.md) | Writes blunt, technical posts about AI and coding for X/Twitter |
 
 ```text
 Write a 30 second launch video script for my app using the trailer skill.
 ```
 
 Trailer gives you the script line by line, what's on screen for each line, two other openings to compare, and a clean read for a voice tool. There are [three finished scripts](./skills/writing/trailer/references/examples.md) to look at first.
-
-### Workflow
-
-| Skill | Description |
-|-------|-------------|
-| [pr](./skills/workflow/pr/SKILL.md) | Automates the full GitHub PR lifecycle: branch, commit, push, open PR |
 
 ### Add a skill
 

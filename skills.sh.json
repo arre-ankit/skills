@@ -7,14 +7,9 @@
       "skills": ["story", "precision", "play", "design-taste-frontend"]
     },
     {
-      "title": "Workflow",
-      "description": "Getting code from branch to merged.",
-      "skills": ["pr"]
-    },
-    {
       "title": "Writing",
-      "description": "Posts in my voice, and scripts for launch videos.",
-      "skills": ["x", "trailer"]
+      "description": "Scripts for launch videos.",
+      "skills": ["trailer"]
     }
   ]
 }

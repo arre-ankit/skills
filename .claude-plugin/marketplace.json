@@ -1,7 +1,7 @@
 {
   "name": "ankit-skills",
   "owner": { "name": "arre-ankit" },
-  "metadata": { "description": "Design taste, workflow and writing skills for coding agents." },
+  "metadata": { "description": "Design taste and launch video scripts for coding agents." },
   "plugins": [
     {
       "name": "design",
@@ -11,18 +11,11 @@
       "skills": ["./skills/design/story", "./skills/design/precision", "./skills/design/play", "./skills/design/design-taste-frontend"]
     },
     {
-      "name": "workflow",
-      "description": "Getting code from branch to merged.",
-      "source": "./",
-      "strict": false,
-      "skills": ["./skills/workflow/pr"]
-    },
-    {
       "name": "writing",
-      "description": "Posts for X in Ankit's voice, and launch video scripts (Trailer).",
+      "description": "Launch video scripts (Trailer).",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/writing/x", "./skills/writing/trailer"]
+      "skills": ["./skills/writing/trailer"]
     }
   ]
 }
