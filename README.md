@@ -2,7 +2,7 @@
 
 # Skills
 
-Skills, commands and prompts for your coding agent. Three give it my design taste, and one writes your launch video script.
+Skills for your coding agent. Three give it my design taste, and one writes your launch video script.
 
 **[See every visual moving at skills.ankitkr.com](https://skills.ankitkr.com)**
 
@@ -67,23 +67,3 @@ Trailer gives you the script line by line, what's on screen for each line, two o
 1. Create `skills/<section>/<skill-name>/SKILL.md` with a `name` and `description` at the top. A new section is just a new folder.
 2. List it in `skills.sh.json` (sections on skills.sh) and `.claude-plugin/marketplace.json` (sections in the installer).
 3. Check it with `npx skills add . --list`.
-
-## Commands
-
-| Command | Description |
-|---------|-------------|
-| [code-style](./commands/code-style.md) | Enforces strict TypeScript code style — pure functions, Zod, Biome, Vitest, no classes |
-| [paralle-agent-command](./commands/paralle-agent-command.md) | Runs changes in a new branch using a parallel agent |
-| [github-cover](./commands/github-cover.md) | Generates a cover image for a GitHub repo from the README |
-
-## Prompts
-
-| Prompt | Description |
-|--------|-------------|
-| [feature-research](./prompts/feature-research.md) | Deep-dive research into a specific feature |
-| [feature-planning](./prompts/feature-planning.md) | Outline a detailed implementation plan |
-| [full-implementation](./prompts/full-implementation.md) | Execute a complete implementation with task tracking |
-| [plan-with-todos](./prompts/plan-with-todos.md) | Create a phased task list for a feature |
-| [bug-investigation](./prompts/bug-investigation.md) | Systematic bug hunting and root cause analysis |
-| [folder-analysis](./prompts/folder-analysis.md) | Analyze a codebase folder in depth |
-| [production-readiness-check](./prompts/production-readiness-check.md) | Review code changes for production quality |
