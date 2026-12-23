@@ -1,7 +1,7 @@
 {
   "name": "ankit-skills",
   "owner": { "name": "arre-ankit" },
-  "metadata": { "description": "Design taste and launch video scripts for coding agents." },
+  "metadata": { "description": "Design taste and launch videos for coding agents." },
   "plugins": [
     {
       "name": "design",
@@ -11,11 +11,11 @@
       "skills": ["./skills/design/story", "./skills/design/precision", "./skills/design/play"]
     },
     {
-      "name": "writing",
-      "description": "Launch video scripts (Trailer).",
+      "name": "launch",
+      "description": "Launch videos and images: Launchscript, Narrator, Score, Reel and Poster.",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/writing/trailer"]
+      "skills": ["./skills/launch/launchscript", "./skills/launch/narrator", "./skills/launch/score", "./skills/launch/reel", "./skills/launch/poster"]
     }
   ]
 }

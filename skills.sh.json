@@ -7,9 +7,9 @@
       "skills": ["story", "precision", "play"]
     },
     {
-      "title": "Writing",
-      "description": "Scripts for launch videos.",
-      "skills": ["trailer"]
+      "title": "Launch",
+      "description": "Everything for launch day: the script, the voice, the music, the video and the picture.",
+      "skills": ["launchscript", "narrator", "score", "reel", "poster"]
     }
   ]
 }
