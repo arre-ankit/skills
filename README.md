@@ -47,6 +47,7 @@ You can also ask for a visual by name: "Use the precision skill, with Cube skyli
 
 | Skill | Description |
 |-------|-------------|
+| [trailer](./skills/writing/trailer/SKILL.md) | Writes launch video scripts that open on a feeling, not the product, with the picture for each line |
 | [x](./skills/writing/x/SKILL.md) | Writes blunt, technical posts about AI and coding for X/Twitter |
 
 ### Add a skill

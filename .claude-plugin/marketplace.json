@@ -19,10 +19,10 @@
     },
     {
       "name": "writing",
-      "description": "Posts for X in Ankit's voice.",
+      "description": "Posts for X in Ankit's voice, and launch video scripts (Trailer).",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/writing/x"]
+      "skills": ["./skills/writing/x", "./skills/writing/trailer"]
     }
   ]
 }
