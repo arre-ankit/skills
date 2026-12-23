@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<!-- The menu of every layout. After adding one: shoot board.html to board.png, put any capture.png here, then shoot this at 2400x1700 to references/menu.png. -->
+<style>
+body{padding:2.6vw;display:grid;grid-template:auto repeat(3,1fr)/repeat(4,1fr);gap:1.6vw 1.6vw}header{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-end}h1{font-size:5vw}header p{font-size:1.5vw;line-height:1.35;color:var(--soft);text-align:right}
+figure>div{aspect-ratio:16/9;border-radius:.8vw;overflow:hidden;background:#fbfaff;box-shadow:0 0 0 .08vw rgb(0 0 0/.08)}iframe,figure img{border:0;width:100%;height:100%;display:block;object-fit:contain}
+figure h2{font-size:1.9vw;letter-spacing:-.04em;margin-top:.7vw}figure p{font-size:1.25vw;color:var(--soft);margin-top:.15vw}
+.ask{background:var(--fg);color:var(--bg);border-radius:.8vw;padding:1.6vw;font-size:1.72vw;line-height:1.3;letter-spacing:-.03em;font-weight:500;aspect-ratio:16/9;align-self:start}.ask b{color:#dcf64a;font-weight:600}
+</style>
+<body class="paper"><header><h1 class="sans">Pick a poster</h1><p>Count what you want to show,<br>then ask for it by name.</p></header>
+<figure><div><iframe src="cover.html"></iframe></div><h2>Cover</h2><p>A name, nothing else</p></figure>
+<figure><div><iframe src="wordmark.html"></iframe></div><h2>Wordmark</h2><p>A short name, very loud</p></figure>
+<figure><div><iframe src="shot.html"></iframe></div><h2>Shot</h2><p>A product that looks good</p></figure>
+<figure><div><iframe src="split.html"></iframe></div><h2>Split</h2><p>1 feature or idea</p></figure>
+<figure><div><iframe src="pair.html"></iframe></div><h2>Pair</h2><p>2 features, or before and after</p></figure>
+<figure><div><iframe src="trio.html"></iframe></div><h2>Trio</h2><p>3 features</p></figure>
+<figure><div><iframe src="bento.html"></iframe></div><h2>Bento</h2><p>4 to 6 features</p></figure>
+<figure><div><iframe src="lineup.html"></iframe></div><h2>Lineup</h2><p>2 to 4 products together</p></figure>
+<figure><div><iframe src="profile.html"></iframe></div><h2>Profile</h2><p>A brand on a social page</p></figure>
+<figure><div><iframe src="closeup.html"></iframe></div><h2>Closeup</h2><p>An app launch or update</p></figure>
+<figure><div><img src="board.png" alt=""></div><h2>Board</h2><p>The whole brand at once</p></figure>
+<div class="ask">"Make a <b>trio</b> for my app, showing <b>search, sync and share</b>, in <b>blue and peach</b>, with <b>scenery</b>, for <b>a tweet</b>."</div></body></html>

@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<!-- Bento: five or so tiles of different sizes that fill the picture. For four to six features at once. Give the best one the wide tile. -->
+<style>
+body{display:grid;grid-template:1fr 1fr/repeat(6,1fr);gap:1.1vw;padding:var(--pad)}.panel{grid-column:span 2}.wide{grid-column:span 4}
+h2{position:relative;padding:1.9vw 2vw;font-size:2.9vw;line-height:1.04;font-weight:inherit}h2 b{display:block}.panel .art{top:34%}.wide .art{left:46%;top:0}.wide h2{font-size:4.6vw;padding:2.4vw}
+</style>
+<body class="paper">
+<section class="panel wide blue"><div class="art" data-art="ring"></div><h2 class="sans">The best one<br>goes here.</h2></section>
+<section class="panel peach"><div class="art" data-art="crowd" data-opt='{"count":4,"heights":[0.3,0.46,0.26,0.52]}'></div><h2 class="sans">For everyone</h2></section>
+<section class="panel lime"><div class="art" data-art="countdown"></div><h2 class="sans">Ready fast</h2></section>
+<section class="panel ink"><div class="art" data-art="cubes" data-opt='{"size":7,"lit":{"16":2,"24":3,"32":1}}'></div><h2 class="sans">Built well</h2></section>
+<section class="panel sky"><div class="art" data-art="layers"></div><h2 class="sans">In layers</h2></section>
+<script type="module" src="art.js"></script></body></html>

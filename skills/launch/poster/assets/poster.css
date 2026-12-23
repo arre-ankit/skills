@@ -1,0 +1,43 @@
+/* Everything is sized in vw, so one layout works at any landscape size. Pick a ground with a class on <body> or a panel. */
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Doto:wght@700&family=Geist:wght@400..700&family=Geist+Mono:wght@500&family=Instrument+Sans:wght@400..700&family=Roboto+Serif:opsz,wdth,wght@8..144,50..100,300..600&family=Unbounded:wght@400..700&display=block");
+* { box-sizing: border-box; margin: 0 }
+html, body { width: 100vw; height: 100vh; overflow: hidden }
+body, .ground { background: var(--bg); color: var(--fg) }
+body { --pad: 2.1vw; position: relative; font-family: "Instrument Sans", sans-serif; -webkit-font-smoothing: antialiased }
+.paper { --bg: #f6f5f1; --fg: #121212; --soft: #6d6a63 }
+.lavender { --bg: #e0def2; --fg: #0d0c1a; --soft: #5f5c78 }
+.ink { --bg: #121212; --fg: #f1efe8; --soft: #a19d93 }
+.blue { --bg: #2a2ee8; --fg: #fff; --soft: #c9caff }
+.peach { --bg: #ffd0c2; --fg: #06323a; --soft: #4f5f60 }
+.lime { --bg: #dcf64a; --fg: #121212; --soft: #55601a }
+.forest { --bg: #0c3b33; --fg: #eaf5e9; --soft: #a3c2b4 }
+.sky { --bg: #b9dcf8; --fg: #0d1c33; --soft: #41597a }
+.orange { --bg: #ee5030; --fg: #fff6ef; --soft: #ffe0d5 }
+/* voices: put one on the headline, or on a panel */
+.sans { font-family: "Instrument Sans"; font-weight: 600; letter-spacing: -.05em }
+.serif { font-family: "Roboto Serif"; font-stretch: 50%; font-weight: 300; letter-spacing: -.035em }
+.dots { font-family: Doto; font-weight: 700; letter-spacing: -.07em; word-spacing: -.22em }
+.round { font-family: Unbounded; font-weight: 600; letter-spacing: -.06em }
+.film { font-family: Anton; font-weight: 400; letter-spacing: -.01em }
+.tech { font-family: Geist; font-weight: 500; letter-spacing: -.045em }
+h1 { font-size: 6.4vw; line-height: .98; font-weight: inherit; text-wrap: balance }
+b { font-weight: 700 }
+.serif b { font-weight: 600 }
+h1 i { font-style: normal; color: var(--soft) }
+.sub { font-size: 1.75vw; line-height: 1.35; letter-spacing: -.015em; color: var(--soft); text-wrap: balance }
+code { display: inline-block; font: 500 1.37vw/1 "Geist Mono"; letter-spacing: 0; background: var(--fg); color: var(--bg); padding: 1.25vw 1.5vw; border-radius: .8vw; white-space: nowrap }
+.pill { display: inline-block; font: 600 1.35vw/1 "Instrument Sans"; background: var(--fg); color: var(--bg); padding: 1.05vw 1.6vw; border-radius: 9vw; white-space: nowrap }
+.panel { position: relative; overflow: hidden; border-radius: 1.1vw; background: var(--bg); color: var(--fg) }
+.art { position: absolute; inset: 0 } .art svg { position: absolute; display: block }
+/* a real screenshot in a frame */
+.browser { background: #fff; border-radius: 1vw 1vw 0 0; overflow: hidden; box-shadow: 0 2.4vw 6vw -1.6vw rgb(10 10 40 / .45) }
+.browser::before { content: ""; display: block; height: 2vw; background: radial-gradient(circle at 1.5vw 50%, #d9d6cf .38vw, transparent .42vw), radial-gradient(circle at 2.7vw 50%, #d9d6cf .38vw, transparent .42vw), radial-gradient(circle at 3.9vw 50%, #d9d6cf .38vw, transparent .42vw), #f3f1ec }
+.browser img { display: block; width: 100% }
+.phone { background: #0b0b0d; border-radius: 3.4vw; padding: .7vw; box-shadow: 0 2.4vw 5vw -1.4vw rgb(10 10 40 / .5) }
+.phone img { display: block; width: 100%; border-radius: 2.8vw }
+/* logo with the name, the app icon, and the white pieces the social layouts share */
+.logo { display: inline-flex; align-items: center; gap: .3em; line-height: 1 } .logo i { width: .78em; height: .78em; flex: none }
+.icon { display: grid; place-items: center; background: #fff; color: var(--brand, #2a2ee8); border-radius: 24%; box-shadow: 0 1.4vw 3vw -1vw rgb(10 10 40 / .45) } .icon i { width: 56%; height: 56% }
+body.mat { display: flex; align-items: center; justify-content: center }
+.sheet { position: relative; overflow: hidden; background: #fff; color: #0d0c1a; --bg: #fff; --fg: #0d0c1a; --soft: #5f5c78; border-radius: var(--round, 2vw) }
+.pic { position: relative; overflow: hidden; background: var(--bg); color: var(--fg) } .pic > img { width: 100%; height: 100%; object-fit: cover; display: block }

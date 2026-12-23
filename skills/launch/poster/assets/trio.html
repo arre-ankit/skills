@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<!-- Trio: three small posters in a row, words on the picture, the same logo strip under each. For three features. -->
+<style>
+body.mat{gap:1.8vw}.sheet{width:30vw;height:42vw;background:#fff;color:var(--fg)}.art{bottom:5.9vw;background:var(--bg)}
+.sheet h2{position:relative;padding:2.1vw;font-size:3.9vw;line-height:1.02;font-weight:inherit}.sheet h2 b{display:block}
+.foot{position:absolute;left:0;right:0;bottom:0;height:6vw;padding:0 2.1vw;background:#fff;color:#0d0c1a;display:flex;align-items:center}.foot .logo{font-size:2.6vw}.foot i{color:var(--brand,#2a2ee8)}
+/* the colour classes come after .sheet, so each poster keeps its own */
+.sheet.blue{--bg:#2a2ee8;--fg:#fff}.sheet.ink{--bg:#121212;--fg:#f1efe8}.sheet.peach{--bg:#ffd0c2;--fg:#06323a}.sheet.sky{--bg:#b9dcf8;--fg:#0d1c33}.sheet.lime{--bg:#dcf64a;--fg:#121212}.sheet.forest{--bg:#0c3b33;--fg:#eaf5e9}.sheet.orange{--bg:#ee5030;--fg:#fff6ef}
+</style>
+<body class="lavender mat"><div class="sheet blue"><div class="art" data-art="scene"></div><h2 class="serif">A long trip.<b>A clear way.</b></h2><div class="foot"><div class="logo serif"><i data-mark></i>Poster</div></div></div>
+<div class="sheet ink"><div class="art" data-art="scene" data-opt='{"view":"bridge","time":"night"}'></div><h2 class="serif">From here<b>to there.</b></h2><div class="foot"><div class="logo serif"><i data-mark></i>Poster</div></div></div>
+<div class="sheet peach"><div class="art" data-art="scene" data-opt='{"view":"path","time":"dusk"}'></div><h2 class="serif">One step<b>at a time.</b></h2><div class="foot"><div class="logo serif"><i data-mark></i>Poster</div></div></div>
+<script type="module" src="art.js"></script></body></html>

@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Say less</title><link rel="stylesheet" href="poster.css">
+<style>
+section { position: absolute; inset: 0; overflow: hidden } section > * { position: absolute }
+.big { font-size: 9vw; line-height: 1; white-space: nowrap; left: 5vw; top: 3.4vw }
+#tile { position: absolute; left: 0; top: 0; background: #ee5030 }
+#tile .art { inset: 0 } #end h1 { position: absolute; left: 5vw; font-size: 11.4vw } #end .pill { position: absolute; left: 5.2vw; top: 42vw; font-size: 1.9vw; transform-origin: 0 50% }
+</style>
+<body class="ink">
+<section class="ground lime" id="count"><div class="art"></div></section>
+<section class="ground blue" id="heap"><div class="art"></div><div class="big sans">So much to say.</div></section>
+<section class="ground peach" id="look"><div class="art"></div><div class="big sans">Give them one thing.</div></section>
+<section class="ground paper" id="end"><h1 class="serif" style="top:11vw">Say less.</h1><h1 class="serif" style="top:22.5vw"><b>Show more.</b></h1><span class="pill">poster + reel</span></section>
+<div id="tile"><div class="art"></div></div>
+<script src="stage.js"></script>
+<script type="module">
+import { countdown, pile, crowd, layers } from "./art.js";
+const { span, lerp, out, inout, back, show, rise, pop, flood, at, beat } = Stage, $ = (s) => document.querySelector(s), W = 1920, H = 1080;
+
+/* a drawing's top-level groups are its parts: keep where each one belongs, then move it from there */
+const parts = (box, art) => { $(box).innerHTML = art; return [...$(box).querySelectorAll("svg > g")].map((g) => ({ g, home: g.getAttribute("transform"), x: +/\(([-\d.]+)/.exec(g.getAttribute("transform"))[1], y: +/\([-\d.]+ ([-\d.]+)/.exec(g.getAttribute("transform"))[1] })); };
+const heap = parts("#heap .art", pile({ count: 46 })), stack = parts("#tile .art", layers({ labels: ["", "", "", ""], ink: "#0d0c1a" }));
+const TALL = [.36, .44, .3, .43, .37], move = (p, x, y, k = 1) => p.g.setAttribute("transform", `translate(${x} ${y}) ${p.home}${k < 1 ? ` scale(${k})` : ""}`);
+
+window.frame = (t) => {
+	const [, much, one, end] = [0, 1, 2, 3].map(at), b = beat(), hit = Stage.cues.music?.hit ?? 11;
+
+	/* the countdown really counts */
+	show($("#count"), t < much + .4);
+	if (t < much) $("#count .art").innerHTML = countdown({ n: 3 - Math.floor(t / (2 * b)), turn: Math.max(1, (t / (2 * b) % 1) * 359) });
+
+	/* the heap falls, a row on each half beat, then gets pulled into one tile */
+	const suck = (i) => inout(span(t, one - .75 + (i % 9) * .02, one - .2 + (i % 9) * .02));
+	flood($("#heap"), t, much, [540, 960, 540, 960], .3); if (t >= one + .4) show($("#heap"), false);
+	heap.forEach((p, i) => {
+		const land = much + .3 + Math.floor(i / 11) * b / 2 + (i * 7 % 11) * .018, d = t - land, fall = d < 0 ? Math.min(1100, 5200 * d * d * 1.2 + 60 * -d) : 22 * Math.abs(Math.sin(d * 16)) * Math.exp(-d * 9), k = suck(i);
+		move(p, (500 - p.x) * k, -fall + (700 - p.y) * k, 1 - .999 * k); show(p.g, t > land - .5 && k < 1);
+	});
+	rise($("#heap .big"), t, much + .3, one - .3);
+
+	/* the tile: born from the heap, hops across, then opens into the poster */
+	const born = back(span(t, one - .35, one)), hop = span(t, one + b, end - b), grow = inout(span(t, end - .1, end + .4)), size = 210 * Math.max(0, born);
+	const px = lerp(W / 2, 1560, 0) + (hop < .5 ? lerp(0, -640, inout(hop * 2)) : lerp(-640, 560, inout(hop * 2 - 1))), py = 510 - 48 * Math.abs(Math.sin(hop * Math.PI * 4)) - 90 * out(span(t, one, one + b));
+	const box = [lerp(px - size / 2, 1060, grow), lerp(py - size / 2, 40, grow), lerp(size, 820, grow), lerp(size, 1000, grow)], T = $("#tile");
+	show(T, t >= one - .35); T.style.cssText += `;left:${box[0]}px;top:${box[1]}px;width:${box[2]}px;height:${box[3]}px;border-radius:${lerp(46, 22, grow)}px;transform:rotate(${(1 - grow) * 14 * Math.sin(hop * Math.PI * 4)}deg)`;
+
+	/* the crowd pops up one by one, and every eye stays on the tile */
+	flood($("#look"), t, one, [455, 855, 415, 855], .4); if (t >= end + .5) show($("#look"), false);
+	if (t >= one && t < end + .5) $("#look .art").innerHTML = crowd({ look: Math.atan2(box[1] + box[3] / 2 - 900, box[0] + box[2] / 2 - W / 2) * 180 / Math.PI, heights: TALL.map((h, i) => h * .78 * Math.max(0.001, back(span(t, one + .1 + i * b / 2, one + .4 + i * b / 2)))) });
+	rise($("#look .big"), t, one + .2, end);
+
+	/* the poster puts itself together, then breathes out on the final hit */
+	show($("#end"), t >= end - .1); $("#end").style.clipPath = `inset(0 0 0 ${(1 - inout(span(t, end - .1, end + .4))) * 100}%)`;
+	const [less, more] = document.querySelectorAll("#end h1"); rise(less, t, end + .2); rise(more, t, end + 2 * b);
+	const open = out(span(t, hit, hit + .5)) * 34 + 8 * Math.sin((t - hit) * 2) * span(t, hit + .3, hit + 1);
+	stack.forEach((p, i) => { const a = end + .3 + i * b / 2; show(p.g, t >= a); move(p, 0, -900 * (1 - out(span(t, a, a + .3))) + (1.5 - i) * open); });
+	pop($("#end .pill"), t, hit);
+};
+window.ready = Stage.load(['400 40px "Anton"', '600 40px "Instrument Sans"', '300 40px "Roboto Serif"', '600 40px "Roboto Serif"']).then(() => frame(0));
+</script></body></html>

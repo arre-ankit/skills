@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<!-- Wordmark: the name, enormous, standing on the bottom edge. For short names, up to 8 letters. It sizes itself to touch both sides, and lifts up when a letter has a tail (g, y, p) so the name stays readable. -->
+<style>
+body{--size:31vw}
+.line{position:absolute;left:3vw;right:3vw;top:3vw;display:flex;justify-content:space-between;align-items:flex-start}.line p{font-size:3vw;line-height:1.08;letter-spacing:-.04em;font-weight:500}
+.big{position:absolute;left:50%;bottom:calc(var(--size)*var(--drop,-.13));transform:translateX(-50%);font-size:var(--size);line-height:.8;white-space:nowrap}
+</style>
+<body class="forest"><div class="line"><p>One plain sentence<br>that says what it is.</p><span class="pill">yoursite.com</span></div><div class="big sans">poster</div>
+<script>document.fonts.ready.then(async()=>{await document.fonts.load('600 100px "Instrument Sans"');const b=document.querySelector('.big'),v=innerWidth/100,fit=.95*innerWidth/b.getBoundingClientRect().width*31;if(/[gjpqyQ]/.test(b.textContent))b.style.setProperty('--drop',.1);document.body.style.setProperty('--size',Math.min(fit,innerHeight/v*.82)+'vw')})</script></body></html>

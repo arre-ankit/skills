@@ -1,0 +1,30 @@
+{
+	"bpm": 120.0,
+	"length": 13,
+	"lines": [
+		{
+			"say": "3, 2, 1",
+			"at": 0,
+			"end": 3
+		},
+		{
+			"say": "So much to say.",
+			"at": 3,
+			"end": 5.5
+		},
+		{
+			"say": "One thing they will look at.",
+			"at": 6,
+			"end": 8.5
+		},
+		{
+			"say": "Say less. Show more.",
+			"at": 9,
+			"end": 11
+		}
+	],
+	"music": {
+		"drop": 3.0,
+		"hit": 11.0
+	}
+}

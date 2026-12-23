@@ -1,0 +1,50 @@
+{
+	"bpm": 116.0,
+	"length": 19.09,
+	"lines": [
+		{
+			"say": "The test failed.",
+			"at": 0.517,
+			"end": 1.46
+		},
+		{
+			"say": "You ran it again, and it passed.",
+			"at": 2.069,
+			"end": 3.86
+		},
+		{
+			"say": "So you shipped it. And you didn't sleep well.",
+			"at": 4.138,
+			"end": 6.38
+		},
+		{
+			"say": "It did happen. You just weren't watching.",
+			"at": 6.724,
+			"end": 8.79
+		},
+		{
+			"say": "Tripwire was.",
+			"at": 9.31,
+			"end": 10.16
+		},
+		{
+			"say": "Every click, every request, in order.",
+			"at": 10.345,
+			"end": 12.57
+		},
+		{
+			"say": "Step back to the second it broke.",
+			"at": 12.931,
+			"end": 14.68
+		},
+		{
+			"say": "Ship it. Then sleep.",
+			"at": 15.0,
+			"end": 16.16
+		}
+	],
+	"music": {
+		"drop": 9.31,
+		"hit": 17.586
+	}
+}

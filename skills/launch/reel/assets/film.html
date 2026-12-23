@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Tripwire, a made-up product. An example film to learn from, not to restyle</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist+Mono:wght@400;500&display=block" />
+<style>
+:root { --day: #f4efe4; --night: #14162b; --wire: #ff4a1c; --good: #1f8a5b; --ink: #17140f; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1920px; height: 1080px; overflow: hidden; background: var(--day); color: var(--ink); font-family: "Bricolage Grotesque", sans-serif; }
+section { position: absolute; inset: 0; overflow: hidden; }
+section > *, .row > * { position: absolute; }
+.mono { font: 400 34px/1 "Geist Mono", monospace; }
+.huge { font-weight: 700; letter-spacing: -.055em; line-height: .9; white-space: nowrap; }
+
+#run { background: var(--day); }
+#cmd { left: 150px; top: 130px; font-size: 44px; }
+#stamp { left: 140px; top: 330px; font-size: 420px; transform-origin: 0 60%; }
+#dots { left: 150px; top: 850px; display: flex; gap: 18px; }
+#dots i { width: 44px; height: 44px; border-radius: 50%; background: var(--good); }
+
+#bed { background: var(--night); color: #f4efe4; }
+#clock { left: 140px; top: 330px; font-size: 420px; font-variant-numeric: tabular-nums; }
+#moon { width: 190px; height: 190px; border-radius: 50%; background: #f6e7b4; }
+#lid { left: 0; right: 0; height: 540px; background: #0a0b16; }
+
+#stop { background: #0a0b16; color: #f4efe4; }
+#stop b { left: 150px; top: 500px; width: 34px; height: 76px; background: #f4efe4; }
+#stop p { left: 220px; top: 505px; font-size: 68px; font-weight: 500; letter-spacing: -.03em; }
+
+#name { background: var(--wire); color: var(--ink); }
+#name h1 { left: 110px; top: 360px; font-size: 400px; font-weight: 800; }
+#name svg { left: 0; top: 0; }
+
+#tape { background: var(--day); }
+#tape h2 { left: 150px; top: 120px; font-size: 118px; }
+#rail { left: 0; top: 600px; height: 6px; width: 1920px; background: var(--ink); }
+.ev { position: absolute; width: 0; top: 600px; }
+.ev i { position: absolute; left: -15px; top: -12px; width: 30px; height: 30px; border-radius: 50%; background: var(--ink); }
+.ev span { position: absolute; left: -120px; width: 240px; text-align: center; font-size: 30px; }
+.ev.up span { top: -84px; } .ev.down span { top: 54px; }
+.ev.bad i { background: var(--wire); left: -30px; top: -27px; width: 60px; height: 60px; } .ev.bad span { font-weight: 500; }
+#head { top: 420px; width: 8px; height: 215px; margin-left: -4px; border-radius: 4px; background: var(--wire); }
+#time { left: 150px; top: 850px; font-size: 130px; font-family: "Geist Mono"; letter-spacing: -.06em; color: var(--wire); }
+
+#last { background: var(--night); color: #f4efe4; }
+#last h2 { left: 140px; font-size: 270px; }
+#rest { width: 190px; height: 190px; border-radius: 50%; background: #f6e7b4; }
+#last code { left: 150px; top: 850px; padding: 34px 44px; border-radius: 20px; background: var(--wire); color: var(--ink); font: 500 46px/1 "Geist Mono"; }
+</style>
+</head>
+<body>
+<section id="run"><div class="mono" id="cmd"></div><div class="huge" id="stamp"></div><div id="dots"></div></section>
+<section id="bed"><div id="moon"></div><div class="huge" id="clock"></div><div id="lid"></div></section>
+<section id="stop"><b></b><p>You just weren't watching.</p></section>
+<section id="name"><svg width="1920" height="1080"><path fill="none" stroke="#17140f" stroke-width="10" stroke-linecap="round" /></svg><h1 class="huge">Tripwire</h1></section>
+<section id="tape"><h2 class="huge"></h2><div id="rail"></div><div id="evs"></div><div id="head"></div><div id="time"></div></section>
+<section id="last"><div id="rest"></div><h2 class="huge" style="top:170px">Ship it.</h2><h2 class="huge" style="top:450px">Then sleep.</h2><code>tripwire replay</code></section>
+<script src="stage.js"></script>
+<script>
+const { span, lerp, out, inout, back, show, rise, pop, type, flood, at, beat, cues } = Stage;
+const $ = (s) => document.querySelector(s);
+const EVENTS = ["open /cart", "GET /items", "click Pay", "POST /order", "wait 40 ms", "500", "retry", "200 OK"], BROKE = 5;
+$("#dots").innerHTML = "<i></i>".repeat(12);
+$("#evs").innerHTML = EVENTS.map((e, i) => `<div class="ev row ${i % 2 ? "down" : "up"} ${i === BROKE ? "bad" : ""}" style="left:${190 + i * 220}px"><i></i><span class="mono" style="font-size:30px">${e}</span></div>`).join("");
+const evs = [...document.querySelectorAll(".ev")], dots = [...document.querySelectorAll("#dots i")], X = (i) => 190 + i * 220;
+
+/* One block for each line of the script. Every cut is a line's own start, so the voice and the picture can't drift. */
+window.frame = (t) => {
+	const [fail, pass, ship, stop, name, every, back_, end] = cues.lines.map((l) => l.at), b = beat();
+
+	/* 1 and 2. It failed. You ran it again, and it passed. */
+	show($("#run"), t < ship + 0.5);
+	const again = pass + b, green = t >= again + b;
+	type($("#cmd"), "$ npm test", t, 0.05, 0.35);
+	if (t >= pass) type($("#cmd"), "$ npm test  again", t, pass - 0.2, again);
+	const stamp = $("#stamp"), hit = green ? again + b : fail;
+	stamp.textContent = green ? "1 passed" : "1 failed"; stamp.style.color = green ? "var(--good)" : "var(--wire)";
+	show(stamp, t >= fail && (t < again - 0.1 || green));
+	stamp.style.transform = `scale(${lerp(1.25, 1, out(span(t, hit, hit + 0.18))) + 0.02 * span(t, hit + 0.2, hit + 2)}) rotate(${green ? 0 : -3 * out(span(t, hit, hit + 0.18))}deg)`;
+	dots.forEach((d, i) => { const a = t < again ? 0.1 + i * 0.03 : again + (i / dots.length) * b; pop(d, t, a); d.style.background = !green && t < again && i === 7 && t >= fail ? "var(--wire)" : "var(--good)"; });
+
+	/* 3. You shipped it, and didn't sleep. Night falls from the top, the clock won't settle. */
+	const bed = $("#bed"); show(bed, t >= ship && t < stop + 0.05); bed.style.clipPath = `inset(0 0 ${(1 - inout(span(t, ship, ship + 0.45))) * 100}% 0)`;
+	const night = Math.floor(lerp(0, 167, out(span(t, ship + 0.3, stop - 0.45))));
+	$("#clock").textContent = `${Math.floor(night / 60) || 12}:${String(night % 60).padStart(2, "0")}`;
+	const m = span(t, ship, stop); $("#moon").style.transform = `translate(${lerp(1250, 1560, m)}px, ${210 - Math.sin(m * Math.PI) * 90}px)`;
+	const shut = inout(span(t, stop - 0.3, stop)); $("#lid").style.top = lerp(-560, 0, shut) + "px"; bed.style.boxShadow = `inset 0 ${-560 * shut}px #0a0b16`;
+
+	/* 4. The stop. One cursor, and nothing else. */
+	show($("#stop"), t >= stop && t < name + 0.45); $("#stop b").style.opacity = Math.floor((t - stop) / b) % 2 ? 0 : 1;
+	rise($("#stop p"), t, stop + 2 * b, Infinity, 0);
+
+	/* 5. The name, on the drop. The wire snaps tight, then rings. */
+	const N = $("#name"); flood(N, t, name, [530, 1720, 540, 150], 0.3); if (t >= every + 0.45) show(N, false);
+	const ring = 170 * Math.exp(-(t - name) * 3.2) * Math.cos((t - name) * 34);
+	$("#name path").setAttribute("d", `M-20 860 Q960 ${860 + (t >= name ? ring : 0)} 1940 860`);
+	$("#name h1").style.transform = `translateY(${ring * 0.12}px)`;
+
+	/* 6. Every click, in order: one on each half beat. */
+	const T = $("#tape"); show(T, t >= every && t < end + 0.45); T.style.clipPath = `inset(0 0 0 ${(1 - inout(span(t, every, every + 0.4))) * 100}%)`;
+	const h2 = $("#tape h2"), second = t >= back_; h2.textContent = second ? "Back to the second it broke" : "Every step, in order";
+	rise(h2, t, second ? back_ : every + 0.15, Infinity, 50);
+	evs.forEach((e, i) => { const a = every + 0.2 + (i * b) / 2; show(e, t >= a); e.style.transform = `scale(${Math.max(0, back(span(t, a, a + 0.25))) * (i === BROKE && second ? 1 + 0.12 * Math.sin((t - back_) * 9) : 1)})`; });
+	/* 7. Then the head runs back to the moment it broke. */
+	const on = span(t, every + 0.2, every + 0.2 + 3.5 * b), rewind = inout(span(t, back_, back_ + 2 * b)), pos = lerp(lerp(X(0), X(7), on), X(BROKE), rewind);
+	$("#head").style.left = pos + "px"; $("#rail").style.width = Math.max(pos, X(7) * on) + "px";
+	const sec = (pos - X(0)) / (X(BROKE) - X(0)) * 3.2; $("#time").textContent = `00:0${sec.toFixed(1)}`;
+
+	/* 8. Give it back: ship it, sleep. The command waits for the final hit. */
+	const L = $("#last"); flood(L, t, end, [600, 1920 - X(BROKE) - 30, 450, X(BROKE) - 30], 0.42);
+	const [one, two] = document.querySelectorAll("#last h2"); rise(one, t, end + 0.1); rise(two, t, end + 2 * b);
+	const up = span(t, end, LENGTH); $("#rest").style.transform = `translate(${lerp(1480, 1560, up)}px, ${lerp(900, 170, out(up))}px)`; // the moon from line 3, now a good night
+	const hitAt = cues.music?.hit ?? end + 4 * b, c = $("#last code"); pop(c, t, hitAt); c.style.transformOrigin = "0 50%";
+	L.style.backgroundColor = t > hitAt ? `color-mix(in oklab, #14162b, #23264a ${span(t, hitAt, LENGTH) * 100}%)` : "";
+};
+window.ready = Stage.load(['700 40px "Bricolage Grotesque"', '800 40px "Bricolage Grotesque"', '500 40px "Bricolage Grotesque"', '400 40px "Geist Mono"', '500 40px "Geist Mono"']).then(() => frame(0));
+</script>
+</body>
+</html>

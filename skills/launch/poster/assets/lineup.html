@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="stylesheet" href="poster.css">
+<!-- Lineup: two to four products side by side, each with its own colour, voice and picture. -->
+<style>
+body{display:grid;grid-template-rows:7vw 1fr;gap:1.5vw;padding:var(--pad)}
+header{display:flex;justify-content:space-between;align-items:center}
+main{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:.95vw;min-height:0}
+.words{position:relative;padding:2.2vw 1.9vw}.words h2{font-size:4.2vw;line-height:1;font-weight:inherit}.words p{margin-top:.8vw;font-size:1.6vw;line-height:1.16;letter-spacing:-.03em}
+.panel .art{top:44%}
+</style>
+<body class="paper"><header><h1 class="sans">Skills</h1><code>npx skills add you/skills</code></header>
+<main>
+<section class="panel blue serif"><div class="art" data-art="pile"></div><div class="words"><h2>Story</h2><p>Websites that<br><b>tell a story.</b></p></div></section>
+<section class="panel ink"><div class="art" data-art="cubes"></div><div class="words"><h2 class="dots">Precision</h2><p class="tech">Technical websites<br><b>that draw.</b></p></div></section>
+<section class="panel peach round"><div class="art" data-art="crowd"></div><div class="words"><h2>Play</h2><p>Websites that<br><b>make you smile.</b></p></div></section>
+</main><script type="module" src="art.js"></script></body></html>
