@@ -1,5 +1,5 @@
 ---
-name: trailer
+name: launchscript
 description: Writes the script for a launch video, line by line, with what the voice says and what the screen shows. Opens on a feeling everyone knows, turns, reveals the thing, and ends by handing it to the viewer. Use whenever the user wants a launch video script, product trailer, promo or demo video voice-over, announcement film, teaser, intro video or "words for my video", when they share a video and like how its script is written, or when they say a script sounds flat, salesy or like a feature list, even if they never say "script".
 license: Apache-2.0
 metadata:
@@ -7,7 +7,7 @@ metadata:
   version: "0.0.1"
 ---
 
-# Trailer
+# Launchscript
 
 A launch video has one job: make someone feel a problem, then show them the way out. So start with the viewer, not the product. If they nod at the first line, they'll stay for the rest.
 
@@ -89,12 +89,14 @@ Never reuse its sentences, and don't take its music or voice either: a video bei
 
 ## If you also make the video
 
-- Record the whole script in one go, with a blank line between lines, then cut it. The voice stays consistent and you pay once.
-- Voice tools usually read too slowly for a launch. Shorten the gaps, then speed it up 5 to 15% without changing the pitch.
-- Fit the picture to the voice, never the other way round.
-- The music's beat should drop on the reveal and end with the video. Ask for the instruments you want, and rule out slow piano, organ, choir and long held chords, which sound sad or like church. Avoid rising whines and anything shrill under a voice.
-- Run speech recognition on the finished video. If it mishears a name, viewers will too.
-- Ask before spending money or sending the script to a paid service, and say what it costs.
+Hand each part to the skill that does it, if it's installed:
+
+- `narrator` records the clean read and finds the time of every line.
+- `score` makes the music. Tell it which line is the stop and which is the reveal, because that's where the silence and the drop go.
+- `reel` turns the picture column into the film.
+- `poster` makes the image that goes with the post.
+
+Fit the picture to the voice, never the other way round. Ask before spending money or sending the script to a paid service, and say what it costs.
 
 ## Avoid
 
