@@ -16,6 +16,12 @@
 | [reel](./skills/launch/reel/SKILL.md) | The video | `npx skills add arre-ankit/skills --skill reel` |
 | [poster](./skills/launch/poster/SKILL.md) | The picture | `npx skills add arre-ankit/skills --skill poster` |
 
+### Writing
+
+| Skill | For | Install |
+|-------|-----|---------|
+| [writer](./skills/writing/writer/SKILL.md) | Articles and posts in my voice | `npx skills add arre-ankit/skills --skill writer` |
+
 Install all of them:
 
 ```bash

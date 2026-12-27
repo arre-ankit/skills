@@ -1,7 +1,7 @@
 {
   "name": "ankit-skills",
   "owner": { "name": "arre-ankit" },
-  "metadata": { "description": "Design taste and launch videos for coding agents." },
+  "metadata": { "description": "Design taste, launch videos and writing for coding agents." },
   "plugins": [
     {
       "name": "design",
@@ -16,6 +16,13 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/launch/launchscript", "./skills/launch/narrator", "./skills/launch/score", "./skills/launch/reel", "./skills/launch/poster"]
+    },
+    {
+      "name": "writing",
+      "description": "Articles and posts from rough notes: Writer.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/writing/writer"]
     }
   ]
 }

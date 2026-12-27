@@ -10,6 +10,11 @@
       "title": "Launch",
       "description": "Everything for launch day: the script, the voice, the music, the video and the picture.",
       "skills": ["launchscript", "narrator", "score", "reel", "poster"]
+    },
+    {
+      "title": "Writing",
+      "description": "Rough notes in, clear writing out.",
+      "skills": ["writer"]
     }
   ]
 }
